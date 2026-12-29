@@ -1,5 +1,7 @@
 # AG3NTS
 
+[![checks](https://github.com/Aim67TQ7/AG3NTS/actions/workflows/ci.yml/badge.svg)](https://github.com/Aim67TQ7/AG3NTS/actions/workflows/ci.yml)
+
 A studio for building business-process agents that a manufacturer can actually trust: each agent has one job, hands work to the next through a durable record, and cannot act on a live system until a person has approved it.
 
 It is built around a problem I kept running into in manufacturing back offices. Order confirmations, supplier invoices and purchasing mail arrive as PDFs in shared mailboxes. Automating that work is easy to demo and hard to run, because the failure that matters is quiet: an agent posts a wrong price to the ERP and nobody sees it until month-end.
